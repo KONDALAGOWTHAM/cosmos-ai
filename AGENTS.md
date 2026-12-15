@@ -1,0 +1,1 @@
+Keep JavaScript throughout. Build the cinematic planet viewer first, then learning tools, profile storage and the API. Preserve offline use, reduced motion, texture attribution and server-only credentials. Run npm run build and smoke-test desktop and mobile after changes.
